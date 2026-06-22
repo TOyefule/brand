@@ -1,0 +1,9 @@
+.env
+med_school.db
+med_school.db-shm
+med_school.db-wal
+__pycache__/
+med_school_agent/__pycache__/
+*.pyc
+*.pyo
+.python-version
